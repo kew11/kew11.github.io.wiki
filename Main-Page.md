@@ -1,7 +1,7 @@
 Welcome to the kew11.github.io wiki!
-[[images/1.jpg]]
-[[images/2.jpg]]
-[[images/4.jpg]]
+[[images/image1.jpg]]
+[[images/image2.jpg]]
+[[images/image3.jpg]]
 [[images/best.png]]
 [[images/dinner.png]]
 [[images/hour.png]]
